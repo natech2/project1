@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Peltier Cooled Helmet Project</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0; padding: 0;
+      background: #0d0d0d;
+      color: #e0e0e0;
+    }
+    header {
+      background: linear-gradient(90deg, #111, #333);
+      color: #00ffcc;
+      padding: 30px;
+      text-align: center;
+      border-bottom: 2px solid #00ffcc;
+    }
+    nav {
+      background: #1a1a1a;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #00ffcc;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ff0066;
+    }
+    section {
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 900px;
+      background: #1a1a1a;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,255,204,0.2);
+    }
+    h2 {
+      color: #00ffcc;
+      border-bottom: 1px solid #333;
+      padding-bottom: 5px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    table, th, td {
+      border: 1px solid #333;
+    }
+    th {
+      background: #222;
+      color: #00ffcc;
+    }
+    td {
+      padding: 10px;
+      color: #e0e0e0;
+    }
+    footer {
+      background: #111;
+      color: #777;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+      border-top: 2px solid #00ffcc;
+    }
+    .highlight {
+      color: #ff0066;
+      font-weight: bold;
+    }
+    button {
+      background: #00ffcc;
+      color: #111;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 15px;
+      cursor: pointer;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    button:hover {
+      background: #ff0066;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Peltier Module Cooled Helmet</h1>
+    <p>Startup Strategy & Cost Overview</p>
+  </header>
+
+  <nav>
+    <a href="#strategy">Strategy</a>
+    <a href="#costs">Costs</a>
+    <a href="#projection">Projection</a>
+  </nav>
+
+  <section id="strategy">
+    <h2>Strategy Brief</h2>
+    <p>
+      Launch with a pilot batch of 100 units, targeting riders and workers in hot climates. 
+      Keep production lean through outsourced shells and in-house electronics assembly. 
+      Marketing focuses on demos, posters, and events to build awareness, supported by strong branding. 
+      Breakeven expected by Year 2 as fixed costs spread across higher production volumes.
+    </p>
+  </section>
+
+  <section id="costs">
+    <h2>Cost Breakdown</h2>
+    <table>
+      <tr><th>Category</th><th>Cost</th></tr>
+      <tr><td>Machinery Setup</td><td>₹3.0 lakh</td></tr>
+      <tr><td>Labour Cost</td><td>₹5.4 lakh</td></tr>
+      <tr><td>Warehouse & Logistics</td><td>₹3.0 lakh</td></tr>
+      <tr><td>Advertising</td><td>₹1.5 lakh</td></tr>
+      <tr><td class="highlight">Fixed Capital Requirement</td><td class="highlight">₹12.9 lakh</td></tr>
+      <tr><td>Production Cost (100 units × ₹2,300)</td><td>₹2.3 lakh</td></tr>
+      <tr><td class="highlight">Total Expected Cost (Year 1)</td><td class="highlight">₹15.2 lakh</td></tr>
+    </table>
+    <button onclick="alert('Total Expected Cost: ₹15.2 lakh')">Show Total Cost</button>
+  </section>
+
+  <section id="projection">
+    <h2>Growth Projection</h2>
+    <p>
+      Year 1: Pilot launch, brand awareness.<br>
+      Year 2: Scale to 500–1,000 units, expand distribution.<br>
+      Year 3: Pan-India presence via e-commerce and institutional buyers.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 Helmet Cooling Startup | Designed for Shark Tank Pitch</p>
+  </footer>
+  <section id="cooling-helmet" style="background-color:#0d0d0d; padding:40px 0;">
+  <h2 style="color:#00ffcc; text-align:center; font-size:28px; margin-bottom:30px;">
+    Cooling Helmet
+  </h2>
+
+  <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:30px;">
+    <!-- Cooling Helmet Product -->
+    <div style="background:#1a1a1a; padding:20px; border-radius:10px; width:300px; text-align:center; box-shadow:0 0 20px rgba(0,255,204,0.3); transition:transform 0.3s;">
+      <img src="helmet.png" alt="Cooling Helmet" style="width:100%; border-radius:8px; border:2px solid #00ffcc;">
+      <h3 style="color:#00ffcc; margin-top:15px;">Cooling Helmet</h3>
+      <p style="color:#cccccc;">Half-face cooling helmet with UV visor and integrated fan system.</p>
+      <p style="color:#ff0066; font-size:20px; font-weight:bold;">₹4,999</p>
+      <button style="padding:10px 20px; background:#00ffcc; color:#0d0d0d; border:none; border-radius:5px; cursor:pointer; font-weight:bold; transition:background 0.3s;">
+        Add to Cart
+      </button>
+    </div>
+  </div>
+</section>
+</body>
+</html>
